@@ -57,5 +57,3 @@ SQLite
 
 Author
 Santosh Kumar
-Author
-Your Name
